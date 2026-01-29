@@ -1,6 +1,6 @@
 # Ovelha no Campo
 
-Este projeto é um experimento visual feito com **HTML, CSS e JavaScript puro**, utilizando a API de **Canvas** para desenhar e animar uma ovelha caminhando livremente por um cenário simples e calmo.
+Este projeto é um experimento visual feito com **HTML, CSS e JavaScript**, utilizando **Canvas** para desenhar e animar ovelhas caminhando livremente por um cenário simples e calmo.
 
 A ideia principal não é realismo, mas sim criar uma cena leve, quase contemplativa, onde pequenos detalhes — como o movimento da grama, as nuvens passando e a ovelha se deslocando — dão vida ao ambiente.
 
